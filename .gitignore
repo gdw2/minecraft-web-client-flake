@@ -1,0 +1,13 @@
+# Nix
+*.swp
+*.swo
+*~
+
+# Editor
+.vscode
+.idea
+*.code-workspace
+
+# Build artifacts
+result
+result-*
